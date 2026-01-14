@@ -1,0 +1,2612 @@
+[
+  {
+    "App Level": {
+      "modes": {
+        "Mode 1": {
+          "Left Panel Open": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "boolean",
+            "$value": true
+          },
+          "Right Panel Open": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "boolean",
+            "$value": true
+          },
+          "Menu Visible": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "boolean",
+            "$value": false
+          },
+          "Fill VIew": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "boolean",
+            "$value": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "Primitives": {
+      "modes": {
+        "Light": {
+          "primary": {
+            "primary-color-0": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-0}"
+            },
+            "primary-color-1": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-1}"
+            },
+            "primary-color-2": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-2}"
+            },
+            "primary-color-3": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-3}"
+            },
+            "primary-color-4": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-4}"
+            },
+            "primary-color-5": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-5}"
+            },
+            "primary-color-6": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-6}"
+            },
+            "primary-color-7": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-7}"
+            },
+            "primary-color-8": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-8}"
+            },
+            "primary-color-9": {
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{indigo.indigo-9}"
+            },
+            "primary-color-light-10": {
+              "$description": "This is for light backgrounds (light mode) (hate that figma don't allow change opacity for a reference variable) Just use the same as primary-6 but set opacity",
+              "$type": "color",
+              "$value": "rgba(34, 139, 230, 0.1)"
+            },
+            "primary-color-light-12": {
+              "$description": "This is a hover for light backgrounds (light mode)",
+              "$type": "color",
+              "$value": "rgba(34, 139, 230, 0.12)"
+            },
+            "primary-color-dark-15": {
+              "$description": "This is for light backgrounds (dark mode)",
+              "$type": "color",
+              "$value": "rgba(34, 139, 230, 0.15)"
+            },
+            "primary-color-dark-20": {
+              "$description": "This is a hover for light backgrounds (dark mode)",
+              "$type": "color",
+              "$value": "rgba(34, 139, 230, 0.2)"
+            }
+          },
+          "blue": {
+            "blue-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e7f5ff"
+            },
+            "blue-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#d0ebff"
+            },
+            "blue-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#a5d8ff"
+            },
+            "blue-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#74c0fc"
+            },
+            "blue-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#4dabf7"
+            },
+            "blue-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#339af0"
+            },
+            "blue-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#228be6"
+            },
+            "blue-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#1c7ed6"
+            },
+            "blue-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#1971c2"
+            },
+            "blue-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#1864ab"
+            }
+          },
+          "indigo": {
+            "indigo-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#edf2ff"
+            },
+            "indigo-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#dbe4ff"
+            },
+            "indigo-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#bac8ff"
+            },
+            "indigo-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#91a7ff"
+            },
+            "indigo-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#748ffc"
+            },
+            "indigo-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#5c7cfa"
+            },
+            "indigo-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#4c6ef5"
+            },
+            "indigo-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#4263eb"
+            },
+            "indigo-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#3b5bdb"
+            },
+            "indigo-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#364fc7"
+            }
+          },
+          "gray": {
+            "gray-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f8f9fa"
+            },
+            "gray-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f1f3f5"
+            },
+            "gray-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e9ecef"
+            },
+            "gray-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#dee2e6"
+            },
+            "gray-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ced4da"
+            },
+            "gray-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#adb5bd"
+            },
+            "gray-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#868e96"
+            },
+            "gray-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#495057"
+            },
+            "gray-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#343a40"
+            },
+            "gray-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#212529"
+            }
+          },
+          "dark": {
+            "dark-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f3f6f7"
+            },
+            "dark-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#d9dde0"
+            },
+            "dark-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#c2c5cb"
+            },
+            "dark-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#aaaeb6"
+            },
+            "dark-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#9397a1"
+            },
+            "dark-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#7b808c"
+            },
+            "dark-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#646977"
+            },
+            "dark-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#4c5162"
+            },
+            "dark-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#353a4d"
+            },
+            "dark-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#1d2338"
+            }
+          },
+          "red": {
+            "red-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fff5f5"
+            },
+            "red-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffe3e3"
+            },
+            "red-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffc9c9"
+            },
+            "red-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffa8a8"
+            },
+            "red-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ff8787"
+            },
+            "red-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ff6b6b"
+            },
+            "red-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fa5252"
+            },
+            "red-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f03e3e"
+            },
+            "red-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e03131"
+            },
+            "red-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#c92a2a"
+            },
+            "red-light-12": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "rgba(250, 82, 82, 0.12)"
+            },
+            "color-red-dark-15": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "rgba(250, 82, 82, 0.15)"
+            }
+          },
+          "teal": {
+            "teal-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e6fcf5"
+            },
+            "teal-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#c3fae8"
+            },
+            "teal-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#96f2d7"
+            },
+            "teal-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#63e6be"
+            },
+            "teal-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#38d9a9"
+            },
+            "teal-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#20c997"
+            },
+            "teal-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#12b886"
+            },
+            "teal-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#0ca678"
+            },
+            "teal-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#099268"
+            },
+            "teal-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#087f5b"
+            }
+          },
+          "grape": {
+            "grape-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f8f0fc"
+            },
+            "grape-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f3d9fa"
+            },
+            "grape-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#eebefa"
+            },
+            "grape-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e599f7"
+            },
+            "grape-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#da77f2"
+            },
+            "grape-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#cc5de8"
+            },
+            "grape-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#be4bdb"
+            },
+            "grape-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ae3ec9"
+            },
+            "grape-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#9c36b5"
+            },
+            "grape-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#862e9c"
+            }
+          },
+          "cyan": {
+            "cyan-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e3fafc"
+            },
+            "cyan-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#c5f6fa"
+            },
+            "cyan-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#99e9f2"
+            },
+            "cyan-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#66d9e8"
+            },
+            "cyan-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#3bc9db"
+            },
+            "cyan-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#22b8cf"
+            },
+            "cyan-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#15aabf"
+            },
+            "cyan-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#1098ad"
+            },
+            "cyan-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#0c8599"
+            },
+            "color-cyan-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#0b7285"
+            }
+          },
+          "orange": {
+            "orange-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fff4e6"
+            },
+            "orange-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffe8cc"
+            },
+            "orange-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffd8a8"
+            },
+            "orange-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffc078"
+            },
+            "orange-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffa94d"
+            },
+            "orange-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ff922b"
+            },
+            "orange-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fd7e14"
+            },
+            "orange-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f76707"
+            },
+            "orange-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e8590c"
+            },
+            "color-orange-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#d9480f"
+            }
+          },
+          "yellow": {
+            "yellow-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fff9db"
+            },
+            "yellow-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fff3bf"
+            },
+            "yellow-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffec99"
+            },
+            "yellow-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffe066"
+            },
+            "yellow-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffd43b"
+            },
+            "yellow-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fcc419"
+            },
+            "yellow-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fab005"
+            },
+            "yellow-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f59f00"
+            },
+            "yellow-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f08c00"
+            },
+            "teal-yellow-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e67700"
+            }
+          },
+          "violet": {
+            "violet-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f3f0ff"
+            },
+            "violet-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e5dbff"
+            },
+            "violet-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#d0bfff"
+            },
+            "violet-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#b197fc"
+            },
+            "violet-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#9775fa"
+            },
+            "violet-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#845ef7"
+            },
+            "violet-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#7950f2"
+            },
+            "violet-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#7048e8"
+            },
+            "violet-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#6741d9"
+            },
+            "violet-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#5f3dc4"
+            }
+          },
+          "pink": {
+            "pink-0": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fff0f6"
+            },
+            "pink-1": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#ffdeeb"
+            },
+            "pink-2": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#fcc2d7"
+            },
+            "pink-3": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#faa2c1"
+            },
+            "pink-4": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f783ac"
+            },
+            "pink-5": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#f06595"
+            },
+            "pink-6": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#e64980"
+            },
+            "pink-7": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#d6336c"
+            },
+            "pink-8": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#c2255c"
+            },
+            "pink-9": {
+              "$scopes": [
+                "ALL_FILLS"
+              ],
+              "$type": "color",
+              "$value": "#a61e4d"
+            }
+          },
+          "color": {
+            "white": {
+              "$type": "color",
+              "$value": "#ffffff"
+            },
+            "black": {
+              "$type": "color",
+              "$value": "#000000"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "Tokens": {
+      "modes": {
+        "Light": {
+          "Text": {
+            "title": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$value": "#1a202c"
+            },
+            "default": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-9}"
+            },
+            "dimmed": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$description": "Use for secondary or less important text",
+              "$type": "color",
+              "$value": "#4a607d"
+            },
+            "link": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{primary.primary-color-6}"
+            },
+            "Primary": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{primary.primary-color-6}"
+              }
+            },
+            "Disabled": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$value": "#5d6e87"
+              }
+            },
+            "Error": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$description": "Use for error texts",
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-6}"
+              },
+              "disabled": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$description": "Use for error texts",
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-4}"
+              }
+            },
+            "Warning": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-6}"
+              }
+            },
+            "Success": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-6}"
+              }
+            },
+            "placeholder": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-5}"
+            },
+            "Gray": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-7}"
+              }
+            },
+            "Indigo": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-6}"
+              }
+            }
+          },
+          "Background": {
+            "body": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$description": "Usually for your application background",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{color.white}"
+            },
+            "transparent": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$type": "color",
+              "$value": "rgba(255, 255, 255, 0)"
+            },
+            "default": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$description": "Use to set a default color for various elements across your application",
+              "$type": "color",
+              "$value": "#f6f7f8"
+            },
+            "default-hover": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$description": "use for hover state for various elements",
+              "$type": "color",
+              "$value": "#e2e6e9"
+            },
+            "framework": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#ffffff"
+            },
+            "framework-alt": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#ffffff"
+            },
+            "Disabled": {
+              "default": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "#f3f4f6"
+              }
+            },
+            "Primary": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{primary.primary-color-6}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{primary.primary-color-7}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(34, 139, 230, 0.1)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(34, 139, 230, 0.12)"
+              }
+            },
+            "Warning": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-6}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-7}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 176, 5, 0.1)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 176, 5, 0.12)"
+              }
+            },
+            "Success": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-6}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-7}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(18, 184, 134, 0.1)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(18, 184, 134, 0.12)"
+              }
+            },
+            "Error": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-6}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-7}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 82, 82, 0.1)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 82, 82, 0.12)"
+              }
+            },
+            "Gray": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-6}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-7}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(134, 142, 150, 0.1)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(134, 142, 150, 0.12)"
+              }
+            },
+            "Indigo": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-6}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-7}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(76, 110, 245, 0.1)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(76, 110, 245, 0.12)"
+              }
+            }
+          },
+          "Border": {
+            "default": {
+              "$scopes": [
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$value": "#c4d0dd"
+            },
+            "Primary": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$value": "#2c3e50"
+              }
+            },
+            "Success": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-6}"
+              }
+            },
+            "Error": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-6}"
+              }
+            },
+            "Gray": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-6}"
+              }
+            },
+            "Warning": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-6}"
+              }
+            },
+            "Indigo": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-6}"
+              }
+            }
+          },
+          "Neutral": {
+            "white": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#ffffff"
+            },
+            "black": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#000000"
+            }
+          },
+          "Gray": {
+            "10": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-0}"
+            },
+            "20": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-1}"
+            },
+            "30": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-2}"
+            },
+            "40": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-3}"
+            },
+            "50": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-4}"
+            },
+            "60": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-5}"
+            },
+            "70": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-6}"
+            },
+            "80": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-7}"
+            },
+            "90": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-8}"
+            },
+            "100": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-9}"
+            }
+          },
+          "Radius": {
+            "radius-none": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 0
+            },
+            "radius-xs": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 2
+            },
+            "radius-sm": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "radius-md": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 8
+            },
+            "radius-lg": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 16
+            },
+            "radius-xl": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 24
+            },
+            "radius-xxl": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 32
+            }
+          },
+          "Padding": {
+            "padding-3xs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "padding-xxs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 8
+            },
+            "padding-xs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 12
+            },
+            "padding-sm": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 16
+            },
+            "padding-md": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 20
+            },
+            "padding-lg": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 24
+            },
+            "padding-xl": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 32
+            }
+          },
+          "Spacing": {
+            "spacing-none": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 0
+            },
+            "spacing-xxs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 2
+            },
+            "spacing-xs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "spacing-sm": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 8
+            },
+            "spacing-md": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 12
+            },
+            "spacing-lg": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 16
+            },
+            "spacing-xl": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 24
+            },
+            "spacing-xxl": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 32
+            }
+          }
+        },
+        "Dark": {
+          "Text": {
+            "title": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$value": "#f3f5f7"
+            },
+            "default": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{dark.dark-0}"
+            },
+            "dimmed": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$description": "Use for secondary or less important text",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{dark.dark-2}"
+            },
+            "link": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{primary.primary-color-4}"
+            },
+            "Primary": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$value": "#b0bdd4"
+              }
+            },
+            "Disabled": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{dark.dark-7}"
+              }
+            },
+            "Error": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$description": "Use for error texts",
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-7}"
+              },
+              "disabled": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$description": "Use for error texts",
+                "$type": "color",
+                "$value": "rgba(224, 49, 49, 0.5)"
+              }
+            },
+            "Warning": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-3}"
+              }
+            },
+            "Success": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-3}"
+              }
+            },
+            "placeholder": {
+              "$scopes": [
+                "TEXT_FILL"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{dark.dark-3}"
+            },
+            "Gray": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-2}"
+              }
+            },
+            "Indigo": {
+              "default": {
+                "$scopes": [
+                  "TEXT_FILL"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-3}"
+              }
+            }
+          },
+          "Background": {
+            "body": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$description": "Usually for your application background",
+              "$type": "color",
+              "$value": "#0f1524"
+            },
+            "transparent": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$type": "color",
+              "$value": "rgba(255, 255, 255, 0)"
+            },
+            "default": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$description": "Use to set a default color for various elements across your application",
+              "$type": "color",
+              "$value": "#212b41"
+            },
+            "default-hover": {
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "EFFECT_COLOR"
+              ],
+              "$description": "use for hover state for various elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{dark.dark-9}"
+            },
+            "framework": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#161f32"
+            },
+            "framework-alt": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#070c16"
+            },
+            "Disabled": {
+              "default": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{dark.dark-9}"
+              }
+            },
+            "Primary": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{primary.primary-color-8}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{primary.primary-color-9}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(34, 139, 230, 0.2)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(34, 139, 230, 0.2)"
+              }
+            },
+            "Warning": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-8}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.teal-yellow-9}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 176, 5, 0.15)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 176, 5, 0.2)"
+              }
+            },
+            "Success": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-8}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-8}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(18, 184, 134, 0.15)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(18, 184, 134, 0.2)"
+              }
+            },
+            "Error": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-8}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-9}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 82, 82, 0.15)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(250, 82, 82, 0.2)"
+              }
+            },
+            "Gray": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-8}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-9}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(134, 142, 150, 0.15)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(134, 142, 150, 0.2)"
+              }
+            },
+            "Indigo": {
+              "filled": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-8}"
+              },
+              "filled-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-9}"
+              },
+              "light": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(76, 110, 245, 0.15)"
+              },
+              "light-hover": {
+                "$scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "EFFECT_COLOR"
+                ],
+                "$type": "color",
+                "$value": "rgba(34, 139, 230, 0.2)"
+              }
+            }
+          },
+          "Border": {
+            "default": {
+              "$scopes": [
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$value": "#2d374e"
+            },
+            "Primary": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{primary.primary-color-3}"
+              }
+            },
+            "Success": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{teal.teal-3}"
+              }
+            },
+            "Error": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{red.red-7}"
+              }
+            },
+            "Gray": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{gray.gray-3}"
+              }
+            },
+            "Warning": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{yellow.yellow-3}"
+              }
+            },
+            "Indigo": {
+              "default": {
+                "$scopes": [
+                  "STROKE_COLOR"
+                ],
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{indigo.indigo-3}"
+              }
+            }
+          },
+          "Neutral": {
+            "white": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#ffffff"
+            },
+            "black": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$value": "#000000"
+            }
+          },
+          "Gray": {
+            "10": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-9}"
+            },
+            "20": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-8}"
+            },
+            "30": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-7}"
+            },
+            "40": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-6}"
+            },
+            "50": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-5}"
+            },
+            "60": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-4}"
+            },
+            "70": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-3}"
+            },
+            "80": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-2}"
+            },
+            "90": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-1}"
+            },
+            "100": {
+              "$scopes": [
+                "ALL_SCOPES"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Primitives",
+              "$value": "{gray.gray-0}"
+            }
+          },
+          "Radius": {
+            "radius-none": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 0
+            },
+            "radius-xs": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 2
+            },
+            "radius-sm": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "radius-md": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 8
+            },
+            "radius-lg": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 16
+            },
+            "radius-xl": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 24
+            },
+            "radius-xxl": {
+              "$scopes": [
+                "CORNER_RADIUS"
+              ],
+              "$type": "float",
+              "$value": 32
+            }
+          },
+          "Padding": {
+            "padding-3xs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "padding-xxs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 8
+            },
+            "padding-xs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 12
+            },
+            "padding-sm": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 16
+            },
+            "padding-md": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 20
+            },
+            "padding-lg": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 24
+            },
+            "padding-xl": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 32
+            }
+          },
+          "Spacing": {
+            "spacing-none": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 0
+            },
+            "spacing-xxs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 2
+            },
+            "spacing-xs": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "spacing-sm": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 8
+            },
+            "spacing-md": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 12
+            },
+            "spacing-lg": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 16
+            },
+            "spacing-xl": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 24
+            },
+            "spacing-xxl": {
+              "$scopes": [
+                "GAP"
+              ],
+              "$type": "float",
+              "$value": 32
+            }
+          }
+        }
+      }
+    }
+  }
+]
