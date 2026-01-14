@@ -3,7 +3,7 @@ import "./globals.css";
 
 // All packages except `@mantine/hooks` require styles imports
 import '@mantine/core/styles.css';
-import { theme } from "./theme";
+import { theme, resolver } from "./theme";
 
 import { ColorSchemeScript, MantineProvider, mantineHtmlProps } from '@mantine/core';
 
@@ -33,7 +33,7 @@ export default function RootLayout({
         <ColorSchemeScript />
       </head>
       <body>
-        <MantineProvider theme={theme} forceColorScheme="dark">{children}</MantineProvider>
+        <MantineProvider theme={theme} cssVariablesResolver={resolver} forceColorScheme="dark">{children}</MantineProvider>
       </body>
     </html>
   );
