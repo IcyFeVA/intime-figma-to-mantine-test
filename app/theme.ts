@@ -1,3 +1,6 @@
+// THIS FILE IS AUTO-GENERATED VIA PASCAL'S TOOL AND WORKS PERFECTLY
+// DO NOT MODIFY MANUALLY
+
 'use client';
 
 import { createTheme, type MantineColorsTuple, type CSSVariablesResolver } from '@mantine/core';
