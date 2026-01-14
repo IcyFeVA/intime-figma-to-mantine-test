@@ -1,4 +1,4 @@
-import { Group, Button, SegmentedControl, Center } from '@mantine/core';
+import { Group, Button, SegmentedControl, Center, ActionIcon } from '@mantine/core';
 import { Camera, Download, ArrowRight, Eye, Code, ExternalLink } from 'lucide-react';
 
 export default function Home() {
@@ -48,6 +48,18 @@ export default function Home() {
             },
           ]}
         />
+
+        <ActionIcon variant="default" size="md" >
+          <Camera size={16} />
+        </ActionIcon>
+
+        <ActionIcon variant="subtle" size="md">
+          <Eye size={16} />
+        </ActionIcon>
+
+        <ActionIcon variant="filled" size="md">
+          <ExternalLink size={16} />
+        </ActionIcon>
       </Group>
 
       <div className="h-16"></div>

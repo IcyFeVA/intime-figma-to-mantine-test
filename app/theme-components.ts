@@ -1,6 +1,6 @@
 'use client';
 
-import { type ButtonProps, type MantineThemeComponents } from '@mantine/core';
+import { ActionIconProps, type ButtonProps, type MantineThemeComponents } from '@mantine/core';
 
 export const components: MantineThemeComponents = {
     Button: {
@@ -22,6 +22,7 @@ export const components: MantineThemeComponents = {
             return { root: {} };
         },
     },
+
     SegmentedControl: {
         defaultProps: {
             size: 'xs',
@@ -40,6 +41,27 @@ export const components: MantineThemeComponents = {
                     backgroundColor: 'var(--background-default-hover)',
                 },
             },
+            control: {
+                padding: '0 4px',
+            },
         }),
+    },
+
+    ActionIcon: {
+        styles: (theme: any, props: ActionIconProps) => {
+            if (props.variant === 'filled') {
+                return {
+                    root: {
+                        '--button-bg': 'var(--background-primary-filled)',
+                    },
+                };
+            }
+            return {
+                root: {
+                    backgroundColor: 'var(--background-default)',
+                    border: '1px solid var(--border-default)',
+                },
+            };
+        },
     },
 };
