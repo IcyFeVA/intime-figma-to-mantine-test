@@ -1,4 +1,6 @@
-import { createTheme, type MantineColorsTuple, type CSSVariablesResolver } from '@mantine/core';
+'use client';
+
+import { createTheme, type MantineColorsTuple, type CSSVariablesResolver, type ButtonProps } from '@mantine/core';
 
 // --- Primitive Color Palettes ---
 const primary: MantineColorsTuple = [
@@ -218,7 +220,24 @@ export const theme = createTheme({
 
     other: {
         // Semantic tokens are mapped to CSS variables below
-    }
+    },
+    components: {
+        Button: {
+            vars: (theme: any, props: ButtonProps) => {
+                if (props.variant === 'default') {
+                    return {
+                        root: {
+                            '--button-bg': 'var(--background-default)',
+                            '--button-bd': 'var(--border-default)',
+                            '--button-color': 'var(--text-default)',
+                            '--button-hover': 'var(--background-default-hover)',
+                        },
+                    };
+                }
+                return { root: {} };
+            },
+        },
+    },
 });
 
 // --- Semantic Token Resolver (Light/Dark Mode) ---

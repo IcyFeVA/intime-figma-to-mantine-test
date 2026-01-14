@@ -5,6 +5,7 @@ export default function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <Group justify="center">
+        <Button variant="default">Default</Button>
         <Button leftSection={<Camera size={14} />} variant="default">
           Gallery
         </Button>
