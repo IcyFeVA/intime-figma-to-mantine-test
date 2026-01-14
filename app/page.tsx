@@ -3,10 +3,11 @@ import { Camera, Download, ArrowRight, Eye, Code, ExternalLink } from 'lucide-re
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-zinc-50 font-sans dark:bg-black">
+    <div className="min-h-screen bg-zinc-50 font-sans p-4 dark:bg-black">
       <Group justify="center">
         <Button variant="default">Default</Button>
-        <Button leftSection={<Camera size={14} />} variant="default">
+
+        <Button leftSection={<Camera size={14} />} variant="outline" size="xs">
           Gallery
         </Button>
 
@@ -21,35 +22,58 @@ export default function Home() {
         </Button>
       </Group>
 
+      <div className="h-16"></div>
+
+      <Group justify="center">
+        <SegmentedControl
+          size="md"
+          data={[
+            {
+              value: 'hello',
+              label: (
+                <Eye size={16} />
+              ),
+            },
+            {
+              value: 'world',
+              label: (
+                <Code size={16} />
+              ),
+            },
+            {
+              value: 'external',
+              label: (
+                <ExternalLink size={16} />
+              ),
+            },
+          ]}
+        />
+      </Group>
+
+      <div className="h-16"></div>
+
       <Group justify="center">
         <SegmentedControl
           data={[
             {
-              value: 'preview',
-              label: (
-                <Center style={{ gap: 10 }}>
-                  <Eye size={16} />
-                  <span>Preview</span>
-                </Center>
-              ),
+              value: 'day',
+              label: 'Day',
             },
             {
-              value: 'code',
-              label: (
-                <Center style={{ gap: 10 }}>
-                  <Code size={16} />
-                  <span>Code</span>
-                </Center>
-              ),
+              value: 'oneWeek',
+              label: '1 W',
             },
             {
-              value: 'export',
-              label: (
-                <Center style={{ gap: 10 }}>
-                  <ExternalLink size={16} />
-                  <span>Export</span>
-                </Center>
-              ),
+              value: 'twoWeeks',
+              label: '2 W',
+            },
+            {
+              value: 'fourWeeks',
+              label: '4 W',
+            },
+            {
+              value: 'oneMonth',
+              label: 'Month',
             },
           ]}
         />

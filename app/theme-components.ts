@@ -4,6 +4,10 @@ import { type ButtonProps, type SegmentedControlProps, type MantineThemeComponen
 
 export const components: MantineThemeComponents = {
     Button: {
+        defaultProps: {
+            color: 'primary',
+            variant: 'default',
+        },
         vars: (theme: any, props: ButtonProps) => {
             if (props.variant === 'default') {
                 return {
@@ -19,16 +23,32 @@ export const components: MantineThemeComponents = {
         },
     },
     SegmentedControl: {
-        vars: (theme: any, props: SegmentedControlProps) => {
-            return {
-                root: {
-                    '--sc-bg': 'var(--background-default)',
-                    '--sc-bd': 'var(--border-default)',
-                    '--sc-color': 'var(--text-default)',
-                    '--sc-hover': 'var(--background-default-hover)',
-                },
-            };
-
+        defaultProps: {
+            size: 'xs',
         },
+        styles: (theme: any) => ({
+            root: {
+                backgroundColor: 'var(--background-default)',
+                border: '1px solid var(--border-default)',
+                separatorColor: 'red',
+            },
+            indicator: {
+                backgroundColor: 'var(--background-primary-filled)',
+            },
+            label: {
+                color: 'var(--text-default)',
+                '&:hover': {
+                    backgroundColor: 'var(--background-default-hover)',
+                },
+            },
+
+        }),
+        // vars: (theme: any, props: ButtonProps) => {
+        //     return {
+        //         root: {
+        //             '--separator-color': 'var(--border-default)',
+        //         },
+        //     };
+        // },
     },
 };
